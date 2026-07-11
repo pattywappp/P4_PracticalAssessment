@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+header {
+    background: #111;
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 1rem;
+    font-weight: bold;
+}
+section {
+    padding: 2rem;
+    flex: 1;
+    text-align: center;
+}
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+.card {
+    background: #fff;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    width: 250px;
+}
+.card img {
+    width: 100%;
+    border-radius: 4px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+    margin: 0 auto;
+    gap: 1rem;
+}
+input, button {
+    padding: 0.5rem;
+}
+button {
+    background: #cc0000;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+footer {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+/* --- Slideshow Gallery Styles --- */
+.slideshow-container {
+    max-width: 600px; /* Adjust this to make the gallery wider or narrower */
+    position: relative;
+    margin: 2rem auto;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.slide {
+    display: none; /* Hide all slides by default */
+}
+
+.slide img {
+    width: 100%;
+    display: block; 
+}
+
+/* Next & Previous Buttons */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 16px;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    transition: 0.3s ease;
+    background-color: rgba(0,0,0,0.5);
+    border: none;
+    z-index: 2;
+}
+
+.next { right: 0; border-radius: 3px 0 0 3px; }
+.prev { left: 0; border-radius: 0 3px 3px 0; }
+
+.prev:hover, .next:hover {
+    background-color: rgba(204,0,0,0.9); /* Depot Red */
+}
+
+/* Fading animation */
+.fade {
+    animation-name: fade;
+    animation-duration: 1s;
+}
+
+@keyframes fade {
+    from {opacity: .4}
+    to {opacity: 1}
+}
+/* --- Product Card Additions --- */
+.card .description {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.card .price {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #111;
+    margin-bottom: 1rem;
+}
+
+.buy-btn {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: background-color 0.2s;
+}
+
+.buy-btn:hover {
+    background-color: #a00000;
+}
+nav a:hover {
+    color: #a00000;
+    transition: 0.3s ease;
+}

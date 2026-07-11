@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PC Sneaker Depot - Premium Nike and Jordan sneakers in Biñan.">
+    <title>PC Sneaker Depot | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>PC Sneaker Depot</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <section>
+        <h2>Welcome to the Depot</h2>
+        <p>Your premier destination for classic silhouettes and modern releases.</p>
+
+        <div class="slideshow-container">
+            <div class="slide fade">
+                <img src="group1.jpg" alt ="Nike Family">
+            </div>
+            <div class="slide fade">
+                <img src="group2.jpg" alt ="Adidas Family">
+            </div>
+            <div class="slide fade">
+                <img src="group 3.jpg" alt ="Puma Family">
+            </div>
+
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        
+        </div>
+    </section>
+    <footer>
+        <p>&copy; <span id="year"></span> PC Sneaker Depot.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
